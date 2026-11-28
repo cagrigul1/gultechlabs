@@ -27,9 +27,9 @@ export function PcBrowserWindow({
   const [tab, setTab] = useState<TabId>('about');
 
   const tabs: { id: TabId; tr: string; en: string; url: string }[] = [
-    { id: 'about', tr: 'Biz Kimiz', en: 'About', url: 'https://gultechlabs.com/' },
-    { id: 'areas', tr: 'Alanlarımız', en: 'What We Do', url: 'https://gultechlabs.com/alanlar' },
-    { id: 'products', tr: 'Ürünler', en: 'Products', url: 'https://gultechlabs.com/urunler' },
+    { id: 'about', tr: 'Biz Kimiz', en: 'About', url: 'https://gultechlabs.dev/' },
+    { id: 'areas', tr: 'Alanlarımız', en: 'What We Do', url: 'https://gultechlabs.dev/alanlar' },
+    { id: 'products', tr: 'Ürünler', en: 'Products', url: 'https://gultechlabs.dev/urunler' },
   ];
 
   const activeTab = tabs.find((t) => t.id === tab) ?? tabs[0];
