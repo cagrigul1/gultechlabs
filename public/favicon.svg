@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B0B0B"/>
+  <!-- Architectural monochrome G + L + T geometric monogram -->
+  <!-- G outer geometric shell -->
+  <path d="M48 21V15H16V49H48V34H38" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- T central crossbar + vertical stem -->
+  <path d="M24 23.5H40M32 23.5V40.5" stroke="#FFFFFF" stroke-width="4" stroke-linecap="square"/>
+  <!-- L interlocking lower-left anchor -->
+  <path d="M24 31.5V40.5H29.5" stroke="#A3A3A3" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
