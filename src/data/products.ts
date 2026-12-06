@@ -32,6 +32,9 @@ export interface ProductItem {
   links?: ProductLink[];
 }
 
+export const NGFISHING_APPSTORE_URL =
+  'https://apps.apple.com/tr/app/ngfishing/id6838911083?l=tr';
+
 /**
  * GULTECHLABS UYGULAMA VİTRİNİ
  * Yeni bir iOS oyunu, SaaS ürünü veya yazılım eklemek için
@@ -44,8 +47,8 @@ export const PRODUCTS: ProductItem[] = [
     version: 'v4.1',
     category: 'game',
     status: 'appstore_ready',
-    statusLabelTr: 'iOS · App Store',
-    statusLabelEn: 'iOS · App Store',
+    statusLabelTr: "App Store'da Yayında",
+    statusLabelEn: 'Live on App Store',
     platforms: ['iOS', 'iPhone & iPad', 'Çevrimdışı'],
     icon: '/assets/ngfishing/icon.png',
     accentColor: '#38BDF8',
@@ -97,9 +100,9 @@ export const PRODUCTS: ProductItem[] = [
     ],
     links: [
       {
-        labelTr: "App Store'da Gör",
-        labelEn: 'View on App Store',
-        url: 'https://apps.apple.com/app/id6838911083',
+        labelTr: "App Store'dan İndir",
+        labelEn: 'Download on App Store',
+        url: NGFISHING_APPSTORE_URL,
         primary: true,
       },
       {

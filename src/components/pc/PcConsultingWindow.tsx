@@ -72,7 +72,7 @@ export function PcConsultingWindow({ lang }: PcConsultingWindowProps) {
     const payload: Record<string, string> = {
       _subject: `[GULTECHLABS · Danışmanlık] ${resolvedTopic} — ${cleanEmail}`,
       _replyto: cleanEmail,
-      _template: 'table',
+      _template: 'basic',
       _captcha: 'false',
       _honey: '',
       ozet: autoSummary,

@@ -7,7 +7,7 @@ import { LabScene } from './components/LabScene';
 import { ComputerScreen, type PcAppId } from './components/ComputerScreen';
 import { ArcadeComputerScreen } from './components/ArcadeComputerScreen';
 import { ProductWindow } from './components/windows/ProductWindow';
-import { PRODUCTS } from './data/products';
+import { NGFISHING_APPSTORE_URL, PRODUCTS } from './data/products';
 import type { IdeaCategoryId, Lang } from './data/content';
 
 export default function App() {
@@ -92,10 +92,19 @@ export default function App() {
       return;
     }
 
-    if (stationId === 'ngfishing' || stationId === 'isradar') {
-      setLiftedCloche(stationId);
+    if (stationId === 'ngfishing') {
+      // Lift the glass cloche and redirect directly to the live App Store download page
+      setLiftedCloche('ngfishing');
       revealTimerRef.current = window.setTimeout(() => {
-        setActiveWindow(stationId);
+        window.location.assign(NGFISHING_APPSTORE_URL);
+      }, 360);
+      return;
+    }
+
+    if (stationId === 'isradar') {
+      setLiftedCloche('isradar');
+      revealTimerRef.current = window.setTimeout(() => {
+        setActiveWindow('isradar');
       }, 360);
     }
   };

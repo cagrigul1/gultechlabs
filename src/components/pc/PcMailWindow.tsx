@@ -80,7 +80,7 @@ export function PcMailWindow({ lang, prefill }: PcMailWindowProps) {
       _subject: isAnonymous
         ? `[GULTECHLABS · Anonim Fikir] ${catLabel} — ${subject.trim()}`
         : `[GULTECHLABS · Fikir] ${catLabel} — ${subject.trim()}`,
-      _template: 'table',
+      _template: 'basic',
       _captcha: 'false',
       _honey: '',
       gonderim_modu: isAnonymous ? 'Anonim (E-posta gizlendi)' : 'İletişim Bilgili',
